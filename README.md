@@ -25,12 +25,12 @@ Software engineer (ENSIT, Tunis) with 3 years of experience building business we
 
 | Project | Description | Stack |
 |---|---|---|
-| [**DiabetesChatbot**](https://github.com/nader00001/DiabetesChatbot) | AI assistant for diabetic patients: Gemini answers aware of the patient's profile, emergency detection safety net, Clean Architecture, DDD, CQRS, unit tests | C#, ASP.NET Core 10, EF Core, PostgreSQL, JWT, Gemini, xUnit |
-| [**delivery-system**](https://github.com/nader00001/delivery-system) | Delivery slot & fleet management with route tracking and notifications; bcrypt + JWT global guard, Swagger | Angular 21, NestJS, TypeORM, PostgreSQL, Jest |
-| [**reservationTerrain**](https://github.com/nader00001/reservationTerrain) | Sports field & gym booking with live occupancy from ESP32 IoT sensors; role-based security, overlap detection, integration tests | Java 17, Spring Boot 3, Spring Security, Angular 19, ESP32 |
-| [**Grimaces-3-D**](https://github.com/nader00001/Grimaces-3-D) · [live demo](https://nader00001.github.io/Grimaces-3-D/) | 3D avatar that mirrors your facial expressions in real time, AI running in the browser | Angular, Three.js, face-api.js |
-| [**Gestion-des-evaluations-de-stagiaire**](https://github.com/nader00001/Gestion-des-evaluations-de-stagiaire) | Internship evaluation platform (CNI internship); prepared statements, JWT, validation, tests | Angular, Node.js / Express, MySQL, Jest |
-| [**StagiaireSpringBoot**](https://github.com/nader00001/StagiaireSpringBoot) | Layered REST API with DTOs, BCrypt, validation, pagination & search | Java 17, Spring Boot 3, JPA, MySQL |
+| [**diabetes-ai-assistant**](https://github.com/nader00001/diabetes-ai-assistant) | AI assistant for diabetic patients: Gemini answers aware of the patient's profile, emergency detection safety net, Clean Architecture, DDD, CQRS, unit tests | C#, ASP.NET Core 10, EF Core, PostgreSQL, JWT, Gemini, xUnit |
+| [**delivery-slot-management**](https://github.com/nader00001/delivery-slot-management) | Delivery slot & fleet management with route tracking and notifications; bcrypt + JWT global guard, Swagger | Angular 21, NestJS, TypeORM, PostgreSQL, Jest |
+| [**smart-sports-booking**](https://github.com/nader00001/smart-sports-booking) | Sports field & gym booking with live occupancy from ESP32 IoT sensors; role-based security, overlap detection, integration tests | Java 17, Spring Boot 3, Spring Security, Angular 19, ESP32 |
+| [**ai-face-mirror-3d**](https://github.com/nader00001/ai-face-mirror-3d) · [live demo](https://nader00001.github.io/ai-face-mirror-3d/) | 3D avatar that mirrors your facial expressions in real time, AI running in the browser | Angular, Three.js, face-api.js |
+| [**internship-evaluation-platform**](https://github.com/nader00001/internship-evaluation-platform) | Internship evaluation platform (CNI internship); prepared statements, JWT, validation, tests | Angular, Node.js / Express, MySQL, Jest |
+| [**intern-management-api**](https://github.com/nader00001/intern-management-api) | Layered REST API with DTOs, BCrypt, validation, pagination & search | Java 17, Spring Boot 3, JPA, MySQL |
 
 ---
 
