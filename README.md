@@ -25,12 +25,12 @@ Software engineer (ENSIT, Tunis) with 3 years of experience building business we
 
 | Project | Description | Stack |
 |---|---|---|
-| [**DiabetesChatbot**](https://github.com/nader00001/DiabetesChatbot) | AI assistant backend for diabetes follow-up, built with Clean Architecture, DDD and CQRS; LLM + PDF/RAG isolated behind a service interface | C#, ASP.NET Core, EF Core, PostgreSQL, JWT, Gemini |
-| [**delivery-system**](https://github.com/nader00001/delivery-system) | Delivery time-slot management app | Angular, NestJS, TypeScript |
-| [**spring_angular**](https://github.com/nader00001/spring_angular) | Customer management application (final-year project) | Java, Spring Boot, Angular |
-| [**reservationTerrain**](https://github.com/nader00001/reservationTerrain) | Sports field booking platform | Java, Spring Boot, Angular |
-| [**pfeassurance**](https://github.com/nader00001/pfeassurance) | Insurance management front end (Nx monorepo) | Angular, TypeScript |
-| [**Grimaces-3-D**](https://github.com/nader00001/Grimaces-3-D) | 3D facial-expression visualisation | Angular, Three.js |
+| [**DiabetesChatbot**](https://github.com/nader00001/DiabetesChatbot) | AI assistant for diabetic patients: Gemini answers aware of the patient's profile, emergency detection safety net, Clean Architecture, DDD, CQRS, unit tests | C#, ASP.NET Core 10, EF Core, PostgreSQL, JWT, Gemini, xUnit |
+| [**delivery-system**](https://github.com/nader00001/delivery-system) | Delivery slot & fleet management with route tracking and notifications; bcrypt + JWT global guard, Swagger | Angular 21, NestJS, TypeORM, PostgreSQL, Jest |
+| [**reservationTerrain**](https://github.com/nader00001/reservationTerrain) | Sports field & gym booking with live occupancy from ESP32 IoT sensors; role-based security, overlap detection, integration tests | Java 17, Spring Boot 3, Spring Security, Angular 19, ESP32 |
+| [**Grimaces-3-D**](https://github.com/nader00001/Grimaces-3-D) · [live demo](https://nader00001.github.io/Grimaces-3-D/) | 3D avatar that mirrors your facial expressions in real time, AI running in the browser | Angular, Three.js, face-api.js |
+| [**Gestion-des-evaluations-de-stagiaire**](https://github.com/nader00001/Gestion-des-evaluations-de-stagiaire) | Internship evaluation platform (CNI internship); prepared statements, JWT, validation, tests | Angular, Node.js / Express, MySQL, Jest |
+| [**StagiaireSpringBoot**](https://github.com/nader00001/StagiaireSpringBoot) | Layered REST API with DTOs, BCrypt, validation, pagination & search | Java 17, Spring Boot 3, JPA, MySQL |
 
 ---
 
